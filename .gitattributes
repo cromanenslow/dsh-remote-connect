@@ -1,0 +1,6 @@
+# Build inputs are pinned byte for byte, including Windows sources.
+* -text
+*.bz2 binary
+*.icns binary
+*.ico binary
+*.png binary
