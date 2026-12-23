@@ -34,7 +34,7 @@
 
   `ec35b18a6c593cf98c3e30db8b98ff93e8940a8c4e690e66b41dfc011d678110`
 
-  该哈希与 `screen/Mac/tailrtc/scripts/build_mbedtls_min.sh`、`screen/Windows/source/tailrtc/scripts/build_mbedtls_min.ps1` 中固定的校验值一致；Windows 树不附带源码包，需时按同一哈希校验官方发布包。构建使用仓库内的最小配置头（`third_party/mbedtls_tailrtc_config.h`）与平台 ALT 头（`third_party/apple_alt/`、`third_party/cng_alt/`），不改变密码算法本身。
+  该哈希与 `screen/Mac/tailrtc/scripts/build_mbedtls_min.sh`、`screen/Windows/source/tailrtc/scripts/build_mbedtls_min.ps1` 中固定的校验值一致。统一构建在 Mac 和 Windows 上使用同一份随附源码；Windows 的独立上游脚本还可按同一哈希校验官方发布包。构建使用仓库内的最小配置头（`third_party/mbedtls_tailrtc_config.h`）与平台 ALT 头（`third_party/apple_alt/`、`third_party/cng_alt/`）。
 
 ### 4.2 Opus / RFC 6716（BSD-3-Clause，内嵌于 TailOpus）
 
@@ -64,6 +64,7 @@ Copyright (c) 2011, The WebRTC project authors. All rights reserved.
 以下组件仅在源码中引用或按需可选，**未打包在发布产物内**，各自仍按其许可授权：
 
 - **Virtual Display Driver**（Windows，MIT，https://github.com/VirtualDrivers/Virtual-Display-Driver）：仅当用户启用虚拟显示器时按需下载安装，仓库与发布包均不含其代码。
+- 上游 Windows 查看页保留语言资源 CDN 地址；可选虚拟显示器驱动也可能使用上游镜像。离线构建不表示运行时不会连接网络。插件的公开更新只使用 GitHub Releases 和固定发行公钥，独立于这些上游资源。
 - **WebRTC 框架**（`stasel/WebRTC`，BSD-3-Clause，https://github.com/stasel/WebRTC）：按 `THIRD_PARTY_LICENSES.md` 仅用于 macOS 测试（`MediaTransportTests` 参考接收端），发布版不打包。仓库内仅保留 `RTCAudioDeviceSupport` 的少量声明头、实现与 4.3 的许可文本，不含 WebRTC 框架二进制。
 
 ## 6. 商标界限
