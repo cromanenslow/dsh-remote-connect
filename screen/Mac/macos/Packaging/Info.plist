@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- PORTABLE: foreground app. LSUIElement intentionally absent (fleet/private
+     build set it to true for menu-bar-only use); see PORTABLE.md. -->
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>TailRemote DSH</string>
+	<key>CFBundleExecutable</key>
+	<string>TailRemote</string>
+	<key>CFBundleIconFile</key>
+	<string>TailRemote.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.dsh.tailremote</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>TailRemote DSH</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>210.4</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Stream this Mac’s system audio when the viewer turns sound on.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>TailRemote connects your browser to this Mac over your Tailscale network.</string>
+</dict>
+</plist>
