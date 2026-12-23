@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="dsh-cs-arc-top" x1="8" y1="8" x2="28" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="dsh-cs-arc-bot" x1="28" y1="28" x2="8" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <path d="M9.5 16.5A9 9 0 0 1 25.1 11.4" stroke="url(#dsh-cs-arc-top)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M22.2 8.8L26.2 11.8L22.1 14.3" stroke="url(#dsh-cs-arc-top)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26.5 19.5A9 9 0 0 1 10.9 24.6" stroke="url(#dsh-cs-arc-bot)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M13.8 27.2L9.8 24.2L13.9 21.7" stroke="url(#dsh-cs-arc-bot)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="13.5" y="14.5" width="9" height="7" rx="1.6" stroke="#2563EB" stroke-width="1.8"/>
+  <path d="M16 23.2H20" stroke="#0284C7" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

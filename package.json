@@ -1,0 +1,38 @@
+{
+  "name": "@local/dsh-cross-sync",
+  "version": "1.8.0",
+  "private": true,
+  "type": "module",
+  "description": "Pair over Tailscale, share screens with the built-in host, and manage sessions with device permissions.",
+  "engines": {
+    "dsh": "^0.2.3-alpha.3 || 0.3.0-alpha.1 || 0.3.0-rc.2 || 0.3.0-rc.3 || 0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib/*.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-settings-general"
+      ]
+    }
+  }
+}

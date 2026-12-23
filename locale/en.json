@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cross-device sync",
+    "description": "Sync sessions, skills, trusted plugins and non-local model settings across macOS and Windows. Paired devices appear as cards with one-click remote screen (requires TailRemote enabled and separately authorized on the target; DSH pairing does not grant screen control) and session management with per-item confirmation for archive, unarchive, move to Trash or restore; a compact device list also appears under Settings → Remote connection. To add a device, pick it from this computer’s Tailscale list and enter its 8-character code, or paste a full pairing code. See origin labels beside chats and hover for the last edit. Manage names and filter chats in Sync settings. ≈ marks historical environment matches; missing evidence is shown as unknown. For session mail, paste the matching prompts on paired devices and approve once on Windows. No transcript sync required."
+  }
+}
